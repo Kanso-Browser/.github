@@ -9,7 +9,7 @@
         <br />
         Lightweight desktop tools built around privacy, speed, and simplicity.
         <br /><br />
-        <img src="https://img.shields.io/badge/status-beta-orange?style=flat-square" />
+        <img src="https://img.shields.io/badge/status-alpha-orange?style=flat-square" />
         <img src="https://img.shields.io/badge/platform-Windows-0078D4?style=flat-square&logo=windows" />
         <img src="https://img.shields.io/badge/built_with-Rust-orange?style=flat-square&logo=rust" />
         <img src="https://img.shields.io/badge/license-See_repository-lightgrey?style=flat-square" />
